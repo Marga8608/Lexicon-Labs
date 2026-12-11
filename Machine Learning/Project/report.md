@@ -56,6 +56,11 @@ of its values and is generally not the most reliable measurement, as it's done m
 with calipers. 
 ![Triceps Skin Thickness vs. BMI](Figure_1.png)
 ![Missing Triceps Skin Thickness vs. BMI](Figure_2.png)
-*Takeaway: Skin thickness scales linearly with BMI (r = 0.67), and diabetic cases cluster toward higher values on both axes. The skin thickness measurements that are missing do not appear to be caused by higher BMI and has approximately the same distribution with regards to BMI, as the existing measurements.*
+*Takeaway: Skin thickness scales linearly with BMI (r = 0.67), and diabetic cases cluster toward higher values on both axes.*
 - skin_thickness (~30% missing) — Low marginal value: Manual caliper measurements show visible noise, and the valid data correlates strongly with bmi (r = 0.67). Imputing it would spend effort reconstructing a noisy proxy for information bmi already captures cleanly.
+
+![Insulin vs. glucose and outcome](insulin_glucose_outcome.png)
+*Observable correlation between the insulin and the glucose measurements.*
 - insulin (~49% missing) — High distortion risk: Because 2-hour insulin is biologically central to diabetes and heavily right-skewed (14 to 846 µU/mL), filling nearly half the column with a single constant or synthetic estimates risks skewing feature weights and distance calculations—especially when glucose (rho = 0.659) already carries much of that metabolic signal.
+
+The cleanest solution is to drop the skin thickness and insulin columns all together.
