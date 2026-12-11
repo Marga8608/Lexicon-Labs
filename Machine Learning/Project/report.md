@@ -13,24 +13,19 @@ diabetes.csv (y = F(x1, x2, x3,...)). The task is binary classification.
 
 When the model has low accuracy, it can produce false positives or false negatives. 
 Determining which is worse depends on the error rate and operational context:
-- False positives lead to unnecessary follow-up testing. 
-At a low rate, this is acceptable, but a high rate creates unsustainable costs,
-forcing the clinic to cap testing or abandon preemptive screening altogether.
-- False negatives carry an immediate, severe risk for the individual patient whose 
-condition goes undiagnosed, though the broader public health impact depends on how 
-frequently they occur.
-Overall, because this model is meant for early screening rather than final diagnosis, 
-false negatives are the more critical error at the individual level, provided the 
-false-positive rate stays within the clinic's testing capacity.
+- False positives lead to unnecessary follow-up testing. At a low rate, this is acceptable, but a high rate creates unsustainable costs,forcing the clinic to cap testing or abandon preemptive screening altogether.
+- False negatives carry an immediate, severe risk for the individual patient whose condition goes undiagnosed, though the broader public health impact depends on how frequently they occur.Overall, because this model is meant for early screening rather than final diagnosis, false negatives are the more critical error at the individual level, provided the false-positive rate stays within the clinic's testing capacity.
 
 ## METHOD
+1. There are no NaN values, however, every column has some 0 measurements, but only two of the columns (pregnancies and outcome) can have a zero as a reasonable value. So the first step would be to decide what to do with all the zeros that signify a lack of a recoded value.
+2. Next step is determining what to do with the columns that have significant amounts of missing values. In this case the skin_thickness and insulin columns vere dropped completely.
+
+## DISCUSSION
 
 The data consists of nine columns (pregnancies, glucose, blood_pressure, skin_thickness,
 insulin, bmi, diabetes_pedigree, age, outcome), and 768 rows, each containing the biometrics
 of one person. 
-There are no NaN values, however, every column has some 0 measurements, but only two of the 
-columns (pregnancies and outcome) can have a zero as a reasonable value. So the first step 
-would be to decide what to do with all the zeros that signify a lack of a recoded value.
+
 - The outcome column has two unique values, 0 and 1, so no action is necessary.
 - Number of zeros in glucose: 5
 - Number of zeros in blood_pressure: 35
@@ -61,6 +56,6 @@ of its values and is generally not the most reliable measurement, as it's done m
 with calipers. 
 ![Triceps Skin Thickness vs. BMI](Figure_1.png)
 ![Missing Triceps Skin Thickness vs. BMI](Figure_2.png)
-*Takeaway: Skin thickness scales linearly with BMI (r = 0.67), and diabetic cases cluster toward higher values on both axes. The skin thickness measurements that are missing do not appear to be caused by
-higher BMI and has approximately the same distribution with regards to BMI, as the existing measurements.*
-The high colinearity between the skin thickness and BMI points to the fact that skin thickness offers little additional information, so imputing roughtly 30% of the total data is hard to justify. The cleaner solution is to drop the skin thickness column all together.
+*Takeaway: Skin thickness scales linearly with BMI (r = 0.67), and diabetic cases cluster toward higher values on both axes. The skin thickness measurements that are missing do not appear to be caused by higher BMI and has approximately the same distribution with regards to BMI, as the existing measurements.*
+- skin_thickness (~30% missing) — Low marginal value: Manual caliper measurements show visible noise, and the valid data correlates strongly with bmi (r = 0.67). Imputing it would spend effort reconstructing a noisy proxy for information bmi already captures cleanly.
+- insulin (~49% missing) — High distortion risk: Because 2-hour insulin is biologically central to diabetes and heavily right-skewed (14 to 846 µU/mL), filling nearly half the column with a single constant or synthetic estimates risks skewing feature weights and distance calculations—especially when glucose (rho = 0.659) already carries much of that metabolic signal.

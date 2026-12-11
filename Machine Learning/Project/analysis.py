@@ -99,4 +99,52 @@ axes[1].set_title("BMI Spread by Skin Thickness Availability")
 axes[1].set_ylabel("BMI (kg/m²)")
 
 plt.tight_layout()
+
+cols = ["insulin", "glucose", "outcome"]
+
+# 1. Pairwise correlations (pandas automatically ignores NaNs per pair)
+print("--- Pearson Correlation (linear) ---")
+print(df[cols].corr(method="pearson").round(3))
+
+print("\n--- Spearman Correlation (rank-based, less sensitive to insulin outliers) ---")
+print(df[cols].corr(method="spearman").round(3))
+
+# 2. Compare insulin stats between non-diabetic (0) and diabetic (1) groups
+print("\n--- Insulin Summary by Outcome ---")
+print(df.groupby("outcome")["insulin"].agg(["count", "mean", "median", "std"]).round(2))
+
+# 3. Check if missingness in insulin relates to glucose levels or diabetes rate
+print("\n--- Recorded vs. Missing Insulin ---")
+missing_check = (
+    df.groupby(df["insulin"].isna())[["glucose", "outcome"]]
+    .agg(["count", "mean", "median"])
+    .round(3)
+)
+missing_check.index = ["Insulin recorded", "Insulin missing"]
+print(missing_check)
+
+# 4. Plot both relationships and save to disk for your report
+fig, axes = plt.subplots(1, 2, figsize=(12, 5))
+
+valid = df[cols].dropna()
+for label, group in valid.groupby("outcome"):
+    axes[0].scatter(
+        group["glucose"],
+        group["insulin"],
+        alpha=0.6,
+        label=f"Outcome = {label}",
+    )
+axes[0].set_title("2-Hour Serum Insulin vs. Glucose by Outcome")
+axes[0].set_xlabel("Plasma Glucose (mg/dL)")
+axes[0].set_ylabel("2-Hour Serum Insulin (µU/mL)")
+axes[0].legend()
+
+ins_0 = df.loc[df["outcome"] == 0, "insulin"].dropna()
+ins_1 = df.loc[df["outcome"] == 1, "insulin"].dropna()
+axes[1].boxplot([ins_0, ins_1], tick_labels=["Outcome = 0 (No)", "Outcome = 1 (Yes)"])
+axes[1].set_title("Insulin Distribution by Diabetes Outcome")
+axes[1].set_ylabel("2-Hour Serum Insulin (µU/mL)")
+
+fig.tight_layout()
+fig.savefig("insulin_glucose_outcome.png", dpi=150)
 plt.show()
