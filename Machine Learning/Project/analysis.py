@@ -3,6 +3,9 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
 from scipy import stats
+from sklearn.model_selection import train_test_split
+from sklearn.impute import SimpleImputer
+from sklearn.preprocessing import StandardScaler
 
 DATA = Path(__file__).parent # the folder this .py file is in
 df = pd.read_csv(DATA / "diabetes.csv") 
@@ -147,4 +150,44 @@ axes[1].set_ylabel("2-Hour Serum Insulin (µU/mL)")
 
 fig.tight_layout()
 fig.savefig("insulin_glucose_outcome.png", dpi=150)
-plt.show()
+# plt.show()
+
+df_clean = df.drop(columns=["skin_thickness", "insulin"])
+
+X = df_clean.drop(columns=["outcome"])
+y = df_clean["outcome"]
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.2,
+    random_state=42,
+    stratify=y,
+)
+
+print("-------------------------Data Split:-------------------------")
+print("Train shape:", X_train.shape, "| Positive rate:", round(y_train.mean(), 3))
+print("Test shape: ", X_test.shape, "| Positive rate:", round(y_test.mean(), 3))
+
+imputer = SimpleImputer(strategy="median").set_output(transform="pandas")
+scaler = StandardScaler().set_output(transform="pandas")
+
+# Imputes the missing values and scales the columns
+X_train_filled = imputer.fit_transform(X_train)
+
+
+X_test_filled = imputer.transform(X_test)
+
+
+train_df = X_train_filled.assign(outcome=y_train)
+test_df = X_test_filled.assign(outcome=y_test)
+
+train_df.to_csv("train.csv", index=False)
+test_df.to_csv("test.csv", index=False)
+
+
+check_train = pd.read_csv("train.csv")
+check_test = pd.read_csv("test.csv")
+print("-------------------------Saved File Check:-------------------------")
+print("train.csv:", check_train.shape, "| NaNs:", check_train.isna().sum().to_dict())
+print("test.csv: ", check_test.shape, "| NaNs:", check_test.isna().sum().to_dict())
