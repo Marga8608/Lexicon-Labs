@@ -1,0 +1,236 @@
+pregnancies,glucose,blood_pressure,bmi,diabetes_pedigree,age,patient_id,model,error_type,actual,predicted
+8.0,194.0,80.0,26.1,0.551,67.0,108,Logistic Regression,False Positive,0,1
+1.0,193.0,50.0,25.9,0.655,24.0,123,Logistic Regression,False Positive,0,1
+3.0,191.0,68.0,30.9,0.299,34.0,18,Logistic Regression,False Positive,0,1
+7.0,179.0,95.0,34.2,0.164,60.0,134,Logistic Regression,False Positive,0,1
+0.0,165.0,90.0,52.3,0.427,23.0,120,Logistic Regression,False Positive,0,1
+0.0,165.0,76.0,47.9,0.259,26.0,9,Logistic Regression,False Positive,0,1
+10.0,162.0,84.0,27.7,0.182,54.0,16,Logistic Regression,False Positive,0,1
+7.0,159.0,64.0,27.4,0.294,40.0,0,Logistic Regression,False Positive,0,1
+6.0,154.0,78.0,46.1,0.571,27.0,34,Logistic Regression,False Positive,0,1
+4.0,154.0,62.0,32.8,0.237,23.0,110,Logistic Regression,False Positive,0,1
+1.0,153.0,82.0,40.6,0.687,23.0,33,Logistic Regression,False Positive,0,1
+1.0,149.0,68.0,29.3,0.349,42.0,86,Logistic Regression,False Negative,1,0
+4.0,148.0,60.0,30.9,0.15,29.0,87,Logistic Regression,False Negative,1,0
+2.0,146.0,76.0,38.2,0.329,29.0,131,Logistic Regression,False Positive,0,1
+12.0,140.0,85.0,37.4,0.244,41.0,97,Logistic Regression,False Positive,0,1
+1.0,139.0,62.0,40.7,0.536,21.0,96,Logistic Regression,False Positive,0,1
+5.0,136.0,84.0,35.0,0.286,35.0,94,Logistic Regression,False Negative,1,0
+4.0,132.0,72.0,32.9,0.302,23.0,49,Logistic Regression,False Negative,1,0
+0.0,131.0,88.0,31.6,0.743,32.0,113,Logistic Regression,False Negative,1,0
+0.0,131.0,72.0,43.2,0.27,26.0,11,Logistic Regression,False Negative,1,0
+3.0,129.0,64.0,26.4,0.219,28.0,70,Logistic Regression,False Negative,1,0
+1.0,128.0,98.0,32.0,1.321,33.0,77,Logistic Regression,False Negative,1,0
+8.0,126.0,88.0,38.5,0.349,49.0,39,Logistic Regression,False Positive,0,1
+6.0,125.0,76.0,33.8,0.121,54.0,45,Logistic Regression,False Negative,1,0
+7.0,125.0,86.0,37.6,0.304,51.0,24,Logistic Regression,False Positive,0,1
+8.0,124.0,76.0,28.7,0.687,52.0,112,Logistic Regression,False Negative,1,0
+6.0,124.0,72.0,27.6,0.368,29.0,93,Logistic Regression,False Negative,1,0
+5.0,124.0,74.0,34.0,0.22,38.0,15,Logistic Regression,False Negative,1,0
+2.0,124.0,68.0,32.9,0.875,30.0,114,Logistic Regression,False Negative,1,0
+4.0,123.0,62.0,32.0,0.226,35.0,43,Logistic Regression,False Negative,1,0
+3.0,121.0,52.0,36.0,0.127,25.0,14,Logistic Regression,False Negative,1,0
+6.0,119.0,50.0,27.1,1.318,33.0,75,Logistic Regression,False Negative,1,0
+4.0,118.0,70.0,44.5,0.904,26.0,127,Logistic Regression,False Positive,0,1
+7.0,114.0,66.0,32.8,0.258,42.0,28,Logistic Regression,False Negative,1,0
+7.0,114.0,64.0,27.4,0.732,34.0,3,Logistic Regression,False Negative,1,0
+0.0,113.0,76.0,33.3,0.278,23.0,35,Logistic Regression,False Negative,1,0
+9.0,112.0,82.0,28.2,1.282,50.0,73,Logistic Regression,False Negative,1,0
+4.0,109.0,64.0,34.8,0.905,26.0,124,Logistic Regression,False Negative,1,0
+7.0,107.0,74.0,29.6,0.254,31.0,22,Logistic Regression,False Negative,1,0
+7.0,106.0,60.0,26.5,0.296,29.0,46,Logistic Regression,False Negative,1,0
+8.0,105.0,100.0,43.3,0.239,45.0,6,Logistic Regression,False Negative,1,0
+13.0,104.0,72.0,31.2,0.465,38.0,141,Logistic Regression,False Negative,1,0
+11.0,103.0,68.0,46.2,0.126,42.0,50,Logistic Regression,False Positive,0,1
+14.0,100.0,78.0,36.6,0.412,46.0,146,Logistic Regression,False Negative,1,0
+2.0,90.0,68.0,38.2,0.503,27.0,145,Logistic Regression,False Negative,1,0
+3.0,78.0,50.0,31.0,0.248,26.0,121,Logistic Regression,False Negative,1,0
+8.0,194.0,80.0,26.1,0.551,67.0,108,Logistic Regression (balanced),False Positive,0,1
+1.0,193.0,50.0,25.9,0.655,24.0,123,Logistic Regression (balanced),False Positive,0,1
+3.0,191.0,68.0,30.9,0.299,34.0,18,Logistic Regression (balanced),False Positive,0,1
+7.0,179.0,95.0,34.2,0.164,60.0,134,Logistic Regression (balanced),False Positive,0,1
+0.0,165.0,76.0,47.9,0.259,26.0,9,Logistic Regression (balanced),False Positive,0,1
+0.0,165.0,90.0,52.3,0.427,23.0,120,Logistic Regression (balanced),False Positive,0,1
+10.0,162.0,84.0,27.7,0.182,54.0,16,Logistic Regression (balanced),False Positive,0,1
+7.0,159.0,64.0,27.4,0.294,40.0,0,Logistic Regression (balanced),False Positive,0,1
+6.0,154.0,78.0,46.1,0.571,27.0,34,Logistic Regression (balanced),False Positive,0,1
+4.0,154.0,62.0,32.8,0.237,23.0,110,Logistic Regression (balanced),False Positive,0,1
+1.0,153.0,82.0,40.6,0.687,23.0,33,Logistic Regression (balanced),False Positive,0,1
+5.0,147.0,75.0,29.9,0.434,28.0,32,Logistic Regression (balanced),False Positive,0,1
+2.0,146.0,76.0,38.2,0.329,29.0,131,Logistic Regression (balanced),False Positive,0,1
+12.0,140.0,85.0,37.4,0.244,41.0,97,Logistic Regression (balanced),False Positive,0,1
+1.0,139.0,62.0,40.7,0.536,21.0,96,Logistic Regression (balanced),False Positive,0,1
+7.0,137.0,90.0,32.0,0.391,39.0,54,Logistic Regression (balanced),False Positive,0,1
+0.0,135.0,94.0,40.6,0.284,26.0,52,Logistic Regression (balanced),False Positive,0,1
+4.0,132.0,72.0,32.9,0.302,23.0,49,Logistic Regression (balanced),False Negative,1,0
+0.0,131.0,88.0,31.6,0.743,32.0,113,Logistic Regression (balanced),False Negative,1,0
+3.0,129.0,64.0,26.4,0.219,28.0,70,Logistic Regression (balanced),False Negative,1,0
+4.0,127.0,88.0,34.5,0.598,28.0,81,Logistic Regression (balanced),False Positive,0,1
+8.0,126.0,88.0,38.5,0.349,49.0,39,Logistic Regression (balanced),False Positive,0,1
+7.0,125.0,86.0,37.6,0.304,51.0,24,Logistic Regression (balanced),False Positive,0,1
+6.0,124.0,72.0,27.6,0.368,29.0,93,Logistic Regression (balanced),False Negative,1,0
+5.0,124.0,74.0,34.0,0.22,38.0,15,Logistic Regression (balanced),False Negative,1,0
+2.0,124.0,68.0,32.9,0.875,30.0,114,Logistic Regression (balanced),False Negative,1,0
+4.0,123.0,62.0,32.0,0.226,35.0,43,Logistic Regression (balanced),False Negative,1,0
+3.0,121.0,52.0,36.0,0.127,25.0,14,Logistic Regression (balanced),False Negative,1,0
+8.0,118.0,72.0,23.1,1.476,46.0,109,Logistic Regression (balanced),False Positive,0,1
+4.0,118.0,70.0,44.5,0.904,26.0,127,Logistic Regression (balanced),False Positive,0,1
+7.0,114.0,64.0,27.4,0.732,34.0,3,Logistic Regression (balanced),False Negative,1,0
+7.0,114.0,66.0,32.8,0.258,42.0,28,Logistic Regression (balanced),False Negative,1,0
+0.0,113.0,76.0,33.3,0.278,23.0,35,Logistic Regression (balanced),False Negative,1,0
+4.0,109.0,64.0,34.8,0.905,26.0,124,Logistic Regression (balanced),False Negative,1,0
+7.0,107.0,74.0,29.6,0.254,31.0,22,Logistic Regression (balanced),False Negative,1,0
+0.0,107.0,76.0,45.3,0.686,24.0,55,Logistic Regression (balanced),False Positive,0,1
+7.0,106.0,60.0,26.5,0.296,29.0,46,Logistic Regression (balanced),False Negative,1,0
+13.0,106.0,72.0,36.6,0.178,45.0,148,Logistic Regression (balanced),False Positive,0,1
+11.0,103.0,68.0,46.2,0.126,42.0,50,Logistic Regression (balanced),False Positive,0,1
+2.0,90.0,68.0,38.2,0.503,27.0,145,Logistic Regression (balanced),False Negative,1,0
+3.0,78.0,50.0,31.0,0.248,26.0,121,Logistic Regression (balanced),False Negative,1,0
+8.0,194.0,80.0,26.1,0.551,67.0,108,k-NN (k=7),False Positive,0,1
+1.0,193.0,50.0,25.9,0.655,24.0,123,k-NN (k=7),False Positive,0,1
+3.0,191.0,68.0,30.9,0.299,34.0,18,k-NN (k=7),False Positive,0,1
+7.0,179.0,95.0,34.2,0.164,60.0,134,k-NN (k=7),False Positive,0,1
+0.0,165.0,90.0,52.3,0.427,23.0,120,k-NN (k=7),False Positive,0,1
+0.0,165.0,76.0,47.9,0.259,26.0,9,k-NN (k=7),False Positive,0,1
+10.0,162.0,84.0,27.7,0.182,54.0,16,k-NN (k=7),False Positive,0,1
+7.0,159.0,64.0,27.4,0.294,40.0,0,k-NN (k=7),False Positive,0,1
+6.0,154.0,78.0,46.1,0.571,27.0,34,k-NN (k=7),False Positive,0,1
+1.0,153.0,82.0,40.6,0.687,23.0,33,k-NN (k=7),False Positive,0,1
+3.0,150.0,76.0,21.0,0.207,37.0,83,k-NN (k=7),False Positive,0,1
+4.0,148.0,60.0,30.9,0.15,29.0,87,k-NN (k=7),False Negative,1,0
+4.0,146.0,92.0,31.2,0.539,61.0,147,k-NN (k=7),False Negative,1,0
+4.0,144.0,82.0,38.5,0.554,37.0,126,k-NN (k=7),False Negative,1,0
+12.0,140.0,85.0,37.4,0.244,41.0,97,k-NN (k=7),False Positive,0,1
+1.0,139.0,62.0,40.7,0.536,21.0,96,k-NN (k=7),False Positive,0,1
+15.0,136.0,70.0,37.1,0.153,43.0,95,k-NN (k=7),False Negative,1,0
+5.0,136.0,84.0,35.0,0.286,35.0,94,k-NN (k=7),False Negative,1,0
+4.0,132.0,72.0,32.9,0.302,23.0,49,k-NN (k=7),False Negative,1,0
+0.0,131.0,88.0,31.6,0.743,32.0,113,k-NN (k=7),False Negative,1,0
+3.0,129.0,64.0,26.4,0.219,28.0,70,k-NN (k=7),False Negative,1,0
+6.0,125.0,76.0,33.8,0.121,54.0,45,k-NN (k=7),False Negative,1,0
+5.0,124.0,74.0,34.0,0.22,38.0,15,k-NN (k=7),False Negative,1,0
+6.0,124.0,72.0,27.6,0.368,29.0,93,k-NN (k=7),False Negative,1,0
+8.0,124.0,76.0,28.7,0.687,52.0,112,k-NN (k=7),False Negative,1,0
+4.0,123.0,62.0,32.0,0.226,35.0,43,k-NN (k=7),False Negative,1,0
+3.0,121.0,52.0,36.0,0.127,25.0,14,k-NN (k=7),False Negative,1,0
+6.0,119.0,50.0,27.1,1.318,33.0,75,k-NN (k=7),False Negative,1,0
+8.0,118.0,72.0,23.1,1.476,46.0,109,k-NN (k=7),False Positive,0,1
+0.0,113.0,76.0,33.3,0.278,23.0,35,k-NN (k=7),False Negative,1,0
+1.0,111.0,94.0,32.8,0.265,45.0,65,k-NN (k=7),False Positive,0,1
+7.0,107.0,74.0,29.6,0.254,31.0,22,k-NN (k=7),False Negative,1,0
+7.0,106.0,60.0,26.5,0.296,29.0,46,k-NN (k=7),False Negative,1,0
+8.0,105.0,100.0,43.3,0.239,45.0,6,k-NN (k=7),False Negative,1,0
+2.0,105.0,75.0,23.3,0.56,53.0,139,k-NN (k=7),False Positive,0,1
+13.0,104.0,72.0,31.2,0.465,38.0,141,k-NN (k=7),False Negative,1,0
+14.0,100.0,78.0,36.6,0.412,46.0,146,k-NN (k=7),False Negative,1,0
+2.0,90.0,68.0,38.2,0.503,27.0,145,k-NN (k=7),False Negative,1,0
+3.0,78.0,50.0,31.0,0.248,26.0,121,k-NN (k=7),False Negative,1,0
+1.0,193.0,50.0,25.9,0.655,24.0,123,Decision Tree (depth=4),False Positive,0,1
+3.0,191.0,68.0,30.9,0.299,34.0,18,Decision Tree (depth=4),False Positive,0,1
+0.0,180.0,78.0,59.4,2.42,25.0,106,Decision Tree (depth=4),False Negative,1,0
+7.0,179.0,95.0,34.2,0.164,60.0,134,Decision Tree (depth=4),False Positive,0,1
+0.0,165.0,90.0,52.3,0.427,23.0,120,Decision Tree (depth=4),False Positive,0,1
+0.0,165.0,76.0,47.9,0.259,26.0,9,Decision Tree (depth=4),False Positive,0,1
+10.0,162.0,84.0,27.7,0.182,54.0,16,Decision Tree (depth=4),False Positive,0,1
+7.0,159.0,64.0,27.4,0.294,40.0,0,Decision Tree (depth=4),False Positive,0,1
+1.0,147.0,94.0,49.3,0.358,27.0,38,Decision Tree (depth=4),False Negative,1,0
+2.0,146.0,76.0,38.2,0.329,29.0,131,Decision Tree (depth=4),False Positive,0,1
+12.0,140.0,85.0,37.4,0.244,41.0,97,Decision Tree (depth=4),False Positive,0,1
+4.0,137.0,84.0,31.2,0.252,30.0,72,Decision Tree (depth=4),False Positive,0,1
+7.0,137.0,90.0,32.0,0.391,39.0,54,Decision Tree (depth=4),False Positive,0,1
+4.0,132.0,72.0,32.9,0.302,23.0,49,Decision Tree (depth=4),False Negative,1,0
+0.0,131.0,72.0,43.2,0.27,26.0,11,Decision Tree (depth=4),False Negative,1,0
+3.0,129.0,64.0,26.4,0.219,28.0,70,Decision Tree (depth=4),False Negative,1,0
+8.0,126.0,88.0,38.5,0.349,49.0,39,Decision Tree (depth=4),False Positive,0,1
+7.0,125.0,86.0,37.6,0.304,51.0,24,Decision Tree (depth=4),False Positive,0,1
+0.0,123.0,88.0,35.2,0.197,29.0,101,Decision Tree (depth=4),False Positive,0,1
+3.0,121.0,52.0,36.0,0.127,25.0,14,Decision Tree (depth=4),False Negative,1,0
+2.0,120.0,76.0,39.7,0.215,29.0,36,Decision Tree (depth=4),False Positive,0,1
+6.0,119.0,50.0,27.1,1.318,33.0,75,Decision Tree (depth=4),False Negative,1,0
+0.0,113.0,76.0,33.3,0.278,23.0,35,Decision Tree (depth=4),False Negative,1,0
+1.0,111.0,94.0,32.8,0.265,45.0,65,Decision Tree (depth=4),False Positive,0,1
+4.0,109.0,64.0,34.8,0.905,26.0,124,Decision Tree (depth=4),False Negative,1,0
+7.0,107.0,74.0,29.6,0.254,31.0,22,Decision Tree (depth=4),False Negative,1,0
+7.0,106.0,60.0,26.5,0.296,29.0,46,Decision Tree (depth=4),False Negative,1,0
+8.0,105.0,100.0,43.3,0.239,45.0,6,Decision Tree (depth=4),False Negative,1,0
+13.0,104.0,72.0,31.2,0.465,38.0,141,Decision Tree (depth=4),False Negative,1,0
+14.0,100.0,78.0,36.6,0.412,46.0,146,Decision Tree (depth=4),False Negative,1,0
+2.0,90.0,68.0,38.2,0.503,27.0,145,Decision Tree (depth=4),False Negative,1,0
+3.0,78.0,50.0,31.0,0.248,26.0,121,Decision Tree (depth=4),False Negative,1,0
+8.0,194.0,80.0,26.1,0.551,67.0,108,Neural Net (MLP),False Positive,0,1
+1.0,193.0,50.0,25.9,0.655,24.0,123,Neural Net (MLP),False Positive,0,1
+3.0,191.0,68.0,30.9,0.299,34.0,18,Neural Net (MLP),False Positive,0,1
+7.0,179.0,95.0,34.2,0.164,60.0,134,Neural Net (MLP),False Positive,0,1
+0.0,165.0,90.0,52.3,0.427,23.0,120,Neural Net (MLP),False Positive,0,1
+0.0,165.0,76.0,47.9,0.259,26.0,9,Neural Net (MLP),False Positive,0,1
+10.0,162.0,84.0,27.7,0.182,54.0,16,Neural Net (MLP),False Positive,0,1
+7.0,159.0,64.0,27.4,0.294,40.0,0,Neural Net (MLP),False Positive,0,1
+6.0,154.0,78.0,46.1,0.571,27.0,34,Neural Net (MLP),False Positive,0,1
+4.0,154.0,62.0,32.8,0.237,23.0,110,Neural Net (MLP),False Positive,0,1
+1.0,153.0,82.0,40.6,0.687,23.0,33,Neural Net (MLP),False Positive,0,1
+5.0,147.0,75.0,29.9,0.434,28.0,32,Neural Net (MLP),False Positive,0,1
+2.0,146.0,76.0,38.2,0.329,29.0,131,Neural Net (MLP),False Positive,0,1
+12.0,140.0,85.0,37.4,0.244,41.0,97,Neural Net (MLP),False Positive,0,1
+1.0,139.0,62.0,40.7,0.536,21.0,96,Neural Net (MLP),False Positive,0,1
+7.0,137.0,90.0,32.0,0.391,39.0,54,Neural Net (MLP),False Positive,0,1
+4.0,132.0,72.0,32.9,0.302,23.0,49,Neural Net (MLP),False Negative,1,0
+3.0,129.0,64.0,26.4,0.219,28.0,70,Neural Net (MLP),False Negative,1,0
+1.0,128.0,98.0,32.0,1.321,33.0,77,Neural Net (MLP),False Negative,1,0
+4.0,127.0,88.0,34.5,0.598,28.0,81,Neural Net (MLP),False Positive,0,1
+8.0,126.0,88.0,38.5,0.349,49.0,39,Neural Net (MLP),False Positive,0,1
+6.0,125.0,76.0,33.8,0.121,54.0,45,Neural Net (MLP),False Negative,1,0
+7.0,125.0,86.0,37.6,0.304,51.0,24,Neural Net (MLP),False Positive,0,1
+8.0,124.0,76.0,28.7,0.687,52.0,112,Neural Net (MLP),False Negative,1,0
+6.0,124.0,72.0,27.6,0.368,29.0,93,Neural Net (MLP),False Negative,1,0
+4.0,123.0,62.0,32.0,0.226,35.0,43,Neural Net (MLP),False Negative,1,0
+3.0,121.0,52.0,36.0,0.127,25.0,14,Neural Net (MLP),False Negative,1,0
+8.0,118.0,72.0,23.1,1.476,46.0,109,Neural Net (MLP),False Positive,0,1
+4.0,118.0,70.0,44.5,0.904,26.0,127,Neural Net (MLP),False Positive,0,1
+7.0,114.0,64.0,27.4,0.732,34.0,3,Neural Net (MLP),False Negative,1,0
+7.0,114.0,66.0,32.8,0.258,42.0,28,Neural Net (MLP),False Negative,1,0
+0.0,113.0,76.0,33.3,0.278,23.0,35,Neural Net (MLP),False Negative,1,0
+4.0,109.0,64.0,34.8,0.905,26.0,124,Neural Net (MLP),False Negative,1,0
+7.0,107.0,74.0,29.6,0.254,31.0,22,Neural Net (MLP),False Negative,1,0
+7.0,106.0,60.0,26.5,0.296,29.0,46,Neural Net (MLP),False Negative,1,0
+13.0,104.0,72.0,31.2,0.465,38.0,141,Neural Net (MLP),False Negative,1,0
+11.0,103.0,68.0,46.2,0.126,42.0,50,Neural Net (MLP),False Positive,0,1
+14.0,100.0,78.0,36.6,0.412,46.0,146,Neural Net (MLP),False Negative,1,0
+2.0,90.0,68.0,38.2,0.503,27.0,145,Neural Net (MLP),False Negative,1,0
+3.0,78.0,50.0,31.0,0.248,26.0,121,Neural Net (MLP),False Negative,1,0
+8.0,194.0,80.0,26.1,0.551,67.0,108,"Random Forest (100 trees, depth=3)",False Positive,0,1
+1.0,193.0,50.0,25.9,0.655,24.0,123,"Random Forest (100 trees, depth=3)",False Positive,0,1
+3.0,191.0,68.0,30.9,0.299,34.0,18,"Random Forest (100 trees, depth=3)",False Positive,0,1
+7.0,179.0,95.0,34.2,0.164,60.0,134,"Random Forest (100 trees, depth=3)",False Positive,0,1
+0.0,165.0,76.0,47.9,0.259,26.0,9,"Random Forest (100 trees, depth=3)",False Positive,0,1
+0.0,165.0,90.0,52.3,0.427,23.0,120,"Random Forest (100 trees, depth=3)",False Positive,0,1
+10.0,162.0,84.0,27.7,0.182,54.0,16,"Random Forest (100 trees, depth=3)",False Positive,0,1
+7.0,159.0,64.0,27.4,0.294,40.0,0,"Random Forest (100 trees, depth=3)",False Positive,0,1
+6.0,154.0,78.0,46.1,0.571,27.0,34,"Random Forest (100 trees, depth=3)",False Positive,0,1
+4.0,154.0,62.0,32.8,0.237,23.0,110,"Random Forest (100 trees, depth=3)",False Positive,0,1
+1.0,153.0,82.0,40.6,0.687,23.0,33,"Random Forest (100 trees, depth=3)",False Positive,0,1
+5.0,147.0,75.0,29.9,0.434,28.0,32,"Random Forest (100 trees, depth=3)",False Positive,0,1
+2.0,146.0,76.0,38.2,0.329,29.0,131,"Random Forest (100 trees, depth=3)",False Positive,0,1
+12.0,140.0,85.0,37.4,0.244,41.0,97,"Random Forest (100 trees, depth=3)",False Positive,0,1
+1.0,139.0,62.0,40.7,0.536,21.0,96,"Random Forest (100 trees, depth=3)",False Positive,0,1
+0.0,137.0,70.0,33.2,0.17,22.0,10,"Random Forest (100 trees, depth=3)",False Positive,0,1
+7.0,137.0,90.0,32.0,0.391,39.0,54,"Random Forest (100 trees, depth=3)",False Positive,0,1
+4.0,137.0,84.0,31.2,0.252,30.0,72,"Random Forest (100 trees, depth=3)",False Positive,0,1
+0.0,135.0,94.0,40.6,0.284,26.0,52,"Random Forest (100 trees, depth=3)",False Positive,0,1
+3.0,129.0,64.0,26.4,0.219,28.0,70,"Random Forest (100 trees, depth=3)",False Negative,1,0
+4.0,127.0,88.0,34.5,0.598,28.0,81,"Random Forest (100 trees, depth=3)",False Positive,0,1
+8.0,126.0,88.0,38.5,0.349,49.0,39,"Random Forest (100 trees, depth=3)",False Positive,0,1
+7.0,125.0,86.0,37.6,0.304,51.0,24,"Random Forest (100 trees, depth=3)",False Positive,0,1
+6.0,124.0,72.0,27.6,0.368,29.0,93,"Random Forest (100 trees, depth=3)",False Negative,1,0
+3.0,121.0,52.0,36.0,0.127,25.0,14,"Random Forest (100 trees, depth=3)",False Negative,1,0
+6.0,119.0,50.0,27.1,1.318,33.0,75,"Random Forest (100 trees, depth=3)",False Negative,1,0
+7.0,114.0,64.0,27.4,0.732,34.0,3,"Random Forest (100 trees, depth=3)",False Negative,1,0
+0.0,113.0,76.0,33.3,0.278,23.0,35,"Random Forest (100 trees, depth=3)",False Negative,1,0
+1.0,111.0,94.0,32.8,0.265,45.0,65,"Random Forest (100 trees, depth=3)",False Positive,0,1
+4.0,109.0,64.0,34.8,0.905,26.0,124,"Random Forest (100 trees, depth=3)",False Negative,1,0
+7.0,107.0,74.0,29.6,0.254,31.0,22,"Random Forest (100 trees, depth=3)",False Negative,1,0
+7.0,106.0,60.0,26.5,0.296,29.0,46,"Random Forest (100 trees, depth=3)",False Negative,1,0
+13.0,104.0,72.0,31.2,0.465,38.0,141,"Random Forest (100 trees, depth=3)",False Negative,1,0
+11.0,103.0,68.0,46.2,0.126,42.0,50,"Random Forest (100 trees, depth=3)",False Positive,0,1
+12.0,100.0,84.0,30.0,0.488,46.0,40,"Random Forest (100 trees, depth=3)",False Positive,0,1
+2.0,90.0,68.0,38.2,0.503,27.0,145,"Random Forest (100 trees, depth=3)",False Negative,1,0
+3.0,78.0,50.0,31.0,0.248,26.0,121,"Random Forest (100 trees, depth=3)",False Negative,1,0

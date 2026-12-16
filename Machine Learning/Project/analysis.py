@@ -5,9 +5,9 @@ import numpy as np
 from scipy import stats
 from sklearn.model_selection import train_test_split
 from sklearn.impute import SimpleImputer
-from sklearn.preprocessing import StandardScaler
 
-DATA = Path(__file__).parent # the folder this .py file is in
+
+DATA = Path(__file__).parent 
 df = pd.read_csv(DATA / "diabetes.csv") 
 
 print("-------------------------Data Analysis:-------------------------")
@@ -170,7 +170,7 @@ print("Train shape:", X_train.shape, "| Positive rate:", round(y_train.mean(), 3
 print("Test shape: ", X_test.shape, "| Positive rate:", round(y_test.mean(), 3))
 
 imputer = SimpleImputer(strategy="median").set_output(transform="pandas")
-scaler = StandardScaler().set_output(transform="pandas")
+
 
 # Imputes the missing values and scales the columns
 X_train_filled = imputer.fit_transform(X_train)
